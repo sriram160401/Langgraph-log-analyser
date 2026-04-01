@@ -117,7 +117,7 @@ def get_embedding_model():
 
 embedding_model = get_embedding_model()
 
-PINECONE_API_KEY = "pcsk_2jfq2_HoUdnnYrjthFPrMKoVc7uzTUTcEaeUbGJuMgZSMYEaF9NYWNsndykn85344LgC1"
+PINECONE_API_KEY = ""
 
 pc = PineconeClient(api_key=PINECONE_API_KEY)
 
@@ -140,7 +140,7 @@ from pinecone import Pinecone, ServerlessSpec
 from langchain_pinecone import PineconeVectorStore
 
 # Set API key
-os.environ["PINECONE_API_KEY"] = "pcsk_2jfq2_HoUdnnYrjthFPrMKoVc7uzTUTcEaeUbGJuMgZSMYEaF9NYWNsndykn85344LgC1"
+os.environ["PINECONE_API_KEY"] = ""
 
 # Initialize Pinecone client
 pc = Pinecone()
